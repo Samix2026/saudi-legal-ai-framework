@@ -10,13 +10,16 @@ Open-source collection of legal skills, source references, and datasets that giv
 
 الموقع: [samix2026.github.io/saudi-legal-ai-framework](https://samix2026.github.io/saudi-legal-ai-framework/)
 
-**حالة الجودة / Quality status:** 5 حالات تقييم في 5 مجالات (العمل، حماية البيانات، الشركات والعقود، التحكيم، الفوترة الإلكترونية)، كلها بحالة `draft` بانتظار مراجعة محامين مرخّصين، ولا توجد نسبة دقة منشورة بعد. · 5 eval cases across 5 domains (labor, PDPL, companies and contracts, arbitration, e-invoicing), all `draft` pending review by licensed lawyers; no accuracy figure is published yet. [قيّم الحالات / Review the cases](evals/README.md)
+**حالة الجودة:** 5 حالات تقييم في 5 مجالات (العمل، حماية البيانات، الشركات والعقود، التحكيم، الفوترة الإلكترونية)، كلها بحالة `draft` بانتظار مراجعة محامين مرخّصين، ولا توجد نسبة دقة منشورة بعد.
+
+**Quality status:** 5 eval cases across 5 domains (labor, PDPL, companies and contracts, arbitration, e-invoicing), all `draft` pending review by licensed lawyers; no accuracy figure is published yet. [قيّم الحالات / Review the cases](evals/README.md)
 
 ---
 
 ## قبل وبعد / Before & After
 
 **السؤال:** "ما مدة التقادم في دعاوى المطالبة التجارية في السعودية؟"
+
 **Question:** "What is the limitation period for commercial claims in Saudi Arabia?"
 
 **بدون الإطار / Without the framework**
@@ -25,6 +28,7 @@ Open-source collection of legal skills, source references, and datasets that giv
 > "Limitation periods typically range from 3 to 10 years under the applicable commercial law."
 
 ❌ مبني على مبادئ غربية عامة — لا يستند إلى أي نظام سعودي.
+
 ❌ Built on generic Western assumptions — cites no Saudi statute.
 
 **مع الإطار / With the framework** (بعد تحميل `skills/commercial-dispute.md` / after loading `skills/commercial-dispute.md`)
@@ -41,10 +45,12 @@ Open-source collection of legal skills, source references, and datasets that giv
 > - Jurisdiction: the specialized Commercial Courts, not the general courts."
 
 ✅ جواب مستند للنظام السعودي الفعلي مع رقم المرسوم ورقم المادة.
+
 ✅ An answer grounded in the actual Saudi statutes, with decree and article numbers.
 
-> المواد 24 و84 و116 راجعتُها على نصوصها المتاحة؛ المادة 297 مأخوذة من `sources/civil-transactions-law.md` ولم تُراجَع على النص الرسمي بعد. جميع المخرجات أولية وتحتاج مراجعة محامٍ مرخّص.
-> Arts. 24, 84 and 116 were checked against available statute text; Art. 297 comes from `sources/civil-transactions-law.md` and has not yet been checked against the official text. All output is preliminary and needs review by a licensed lawyer.
+> **حالة التحقق:** المادتان 84 و116 قُورنتا بنسخة غير رسمية من نظام الأوراق التجارية منشورة على موقع جامعة الملك سعود (وفقرة المادة 116 فيها مقطوعة). المادة 24 مستندة إلى مصادر ثانوية (صحافة ومذكرة مكتب محاماة). المادة 297 مأخوذة من `sources/civil-transactions-law.md`. لم تُطابَق أي منها بعد مع النص الرسمي في boe.gov.sa. جميع المخرجات أولية وتحتاج مراجعة محامٍ مرخّص.
+
+> **Verification status:** Arts. 84 and 116 were compared with an unofficial copy of the Commercial Papers Law hosted by King Saud University (the Art. 116 passage is truncated there). Art. 24 rests on secondary sources (press reports and a law-firm briefing). Art. 297 comes from `sources/civil-transactions-law.md`. None has yet been checked against the official text on boe.gov.sa. All output is preliminary and needs review by a licensed lawyer.
 
 ---
 

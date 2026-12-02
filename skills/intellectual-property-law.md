@@ -1,6 +1,8 @@
 ## Skill: نظام الملكية الفكرية — المملكة العربية السعودية
 
-**آخر تحديث للمحتوى / Content last updated:** 2026-11-04 | **المراجعة القانونية / Legal review:** لم يُراجَع بعد من محامٍ مرخّص / Not yet reviewed by a licensed Saudi lawyer
+**آخر تحديث للمحتوى:** 2026-11-04 · **المراجعة القانونية:** لم يُراجَع بعد من محامٍ مرخّص
+
+**Content last updated:** 2026-11-04 · **Legal review:** Not yet reviewed by a licensed Saudi lawyer
 
 ### الهدف من هذا الـ Skill
 
