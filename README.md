@@ -10,24 +10,47 @@ Open-source collection of legal skills, source references, and datasets that giv
 
 الموقع: [samix2026.github.io/saudi-legal-ai-framework](https://samix2026.github.io/saudi-legal-ai-framework/)
 
+**حالة الجودة:** 5 حالات تقييم في 5 مجالات (العمل، حماية البيانات، الشركات والعقود، التحكيم، الفوترة الإلكترونية)، كلها بحالة `draft` بانتظار مراجعة محامين مرخّصين، ولا توجد نسبة دقة منشورة بعد.
+
+**Quality status:** 5 eval cases across 5 domains (labor, PDPL, companies and contracts, arbitration, e-invoicing), all `draft` pending review by licensed lawyers; no accuracy figure is published yet. [قيّم الحالات / Review the cases](evals/README.md)
+
 ---
 
-## قبل وبعد
+## قبل وبعد / Before & After
 
 **السؤال:** "ما مدة التقادم في دعاوى المطالبة التجارية في السعودية؟"
 
-**بدون الإطار**
+**Question:** "What is the limitation period for commercial claims in Saudi Arabia?"
+
+**بدون الإطار / Without the framework**
 > "تتراوح مدة التقادم عادة بين 3 و10 سنوات وفقا للقانون التجاري المعمول به."
+>
+> "Limitation periods typically range from 3 to 10 years under the applicable commercial law."
 
 ❌ مبني على مبادئ غربية عامة — لا يستند إلى أي نظام سعودي.
 
-**مع الإطار** (بعد تحميل `skills/commercial-dispute.md`)
-> "وفقا لنظام المحاكم التجارية الصادر بالمرسوم الملكي م/93 لعام 1441ه:
-> الدعاوى التجارية العامة: 5 سنوات (المادة 24). الأوراق التجارية: 3 سنوات (نظام الأوراق التجارية م/84).
-> حقوق التجار عن سلع لغير التجار: سنة واحدة (المادة 297 نظام المعاملات المدنية م/191).
-> الاختصاص: المحاكم التجارية المتخصصة وليس المحاكم العامة."
+❌ Built on generic Western assumptions — cites no Saudi statute.
+
+**مع الإطار / With the framework** (بعد تحميل `skills/commercial-dispute.md` / after loading `skills/commercial-dispute.md`)
+> "وفقا لنظام المحاكم التجارية الصادر بالمرسوم الملكي م/93 لعام 1441هـ:
+> - الدعاوى التجارية العامة: لا تُسمع بعد 5 سنوات من نشوء الحق (المادة 24)، ما لم يُقرّ المدعى عليه بالحق أو يقدّم المدعي عذرا تقبله المحكمة.
+> - الكمبيالة: 3 سنوات على القابل من تاريخ الاستحقاق، وسنة على الساحب والمظهرين من تاريخ الاحتجاج (المادة 84 من نظام الأوراق التجارية، المرسوم الملكي م/37 لعام 1383هـ). الشيك له مدد أقصر (المادة 116).
+> - حقوق التجار عن سلع لغير التجار: سنة واحدة (المادة 297 من نظام المعاملات المدنية، م/191 لعام 1444هـ).
+> - الاختصاص: المحاكم التجارية المتخصصة وليس المحاكم العامة."
+>
+> "Under the Commercial Courts Law (Royal Decree M/93, 1441H):
+> - General commercial claims: not heard after 5 years from the date the right arose (Art. 24), unless the defendant acknowledges the right or the claimant shows an excuse the court accepts.
+> - Bills of exchange: 3 years against the acceptor from maturity, and 1 year against the drawer and endorsers from the date of protest (Art. 84, Commercial Papers Law, Royal Decree M/37, 1383H). Cheques have shorter periods (Art. 116).
+> - Traders' claims for goods sold to non-traders: 1 year (Art. 297, Civil Transactions Law, M/191, 1444H).
+> - Jurisdiction: the specialized Commercial Courts, not the general courts."
 
 ✅ جواب مستند للنظام السعودي الفعلي مع رقم المرسوم ورقم المادة.
+
+✅ An answer grounded in the actual Saudi statutes, with decree and article numbers.
+
+> **حالة التحقق:** المادتان 84 و116 قُورنتا بنسخة غير رسمية من نظام الأوراق التجارية منشورة على موقع جامعة الملك سعود (وفقرة المادة 116 فيها مقطوعة). المادة 24 مستندة إلى مصادر ثانوية (صحافة ومذكرة مكتب محاماة). المادة 297 مأخوذة من `sources/civil-transactions-law.md`. لم تُطابَق أي منها بعد مع النص الرسمي في boe.gov.sa. جميع المخرجات أولية وتحتاج مراجعة محامٍ مرخّص.
+
+> **Verification status:** Arts. 84 and 116 were compared with an unofficial copy of the Commercial Papers Law hosted by King Saud University (the Art. 116 passage is truncated there). Art. 24 rests on secondary sources (press reports and a law-firm briefing). Art. 297 comes from `sources/civil-transactions-law.md`. None has yet been checked against the official text on boe.gov.sa. All output is preliminary and needs review by a licensed lawyer.
 
 ---
 

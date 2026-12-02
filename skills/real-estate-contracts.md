@@ -3,6 +3,10 @@
 
 **Version:** 1.0 | **Applies to:** All AI assistants | **Language:** AR / EN
 
+**آخر تحديث للمحتوى:** 2026-05-30 · **المراجعة القانونية:** لم يُراجَع بعد من محامٍ مرخّص
+
+**Content last updated:** 2026-05-30 · **Legal review:** Not yet reviewed by a licensed Saudi lawyer
+
 ---
 
 ## ⚠️ تحذير / Warning
